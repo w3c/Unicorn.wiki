@@ -1,0 +1,35 @@
+[[PageOutline]]
+
+= Frequently Asked Questions =
+Please send additional questions or suggestions to the [http://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list !public-unicorn@w3.org
+
+== What is Unicorn? ==
+Unicorn is W3C's unified validator, which helps people improve the quality of their Web pages by performing a variety of checks. Unicorn gathers the results of the popular HTML and CSS validators, as well as other useful services.
+
+== What does "validation" mean? ==
+Validation is a process of testing some piece of content (HTML, CSS, etc.) against a set of rules. The HTML validator determines whether the markup conforms to the grammar of HTML (e.g., as expressed through a document type definition, or DTD). The CSS validator determines whether the CSS rules conform to CSS syntax.
+
+Learn more [http://validator.w3.org/docs/help.html#validation_basics about markup validation].
+
+== How do I get started making my pages valid? ==
+See [http://www.w3.org/QA/2002/09/Step-by-step Making your website valid: a step by step guide] and see other [http://www.w3.org/QA/Library/#websitequality resources on Web quality].
+
+== What validation services does Unicorn perform? == #checks
+Today Unicorn aggregates results from the following tools:
+
+ * [http://validator.w3.org/ Markup validator (HTML, XHTML, ...)]. See also the [http://validator.w3.org/docs/help.html Markup validator FAQ].
+ * [http://jigsaw.w3.org/css-validator/ CSS validator]. See also the [http://www.websitedev.de/css/validator-faq CSS validator FAQ].
+ * [http://validator.w3.org/mobile/ mobileOK checker].
+ * [http://validator.w3.org/feed/ Feed checker (RSS, Atom)]. See also the [http://validator.w3.org/feed/about.html Feed validator FAQ].
+
+== Unicorn reports false positives! ==
+Unicorn gathers results from other validators and Web Services. Unicorn reporting errors means the corresponding validator did report errors. If you believe this is wrong, you should contact the maintainer of this validator directly as Unicorn is not faulty here.
+
+== How do I write a new validation service to be part of Unicorn? ==
+See our information about [http://code.w3.org/unicorn/wiki#AddanewservicetoUnicorn developing a new service for Unicorn].
+
+== How can I contribute code to the Unicorn project? ==
+See [http://code.w3.org/unicorn/wiki#DevelopUnicornandValidationServices information about contributing code to Unicorn].
+
+== Can I download and install Unicorn? ==
+Yes! Unicorn is an open source software which means anyone can download, use, modify and redistribute it freely. Full instructions on how to install Unicorn are [Documentation/Install available]

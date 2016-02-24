@@ -1,0 +1,35 @@
+== observer.wadl ==
+{{{
+<?xml version="1.0"  encoding="utf-8"?>
+
+<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	    xsi:schemaLocation="http://research.sun.com/wadl wadl.xsd"
+	    xmlns="http://research.sun.com/wadl"
+	    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+		xmlns:uco="http://www.w3.org/unicorn/observationresponse">
+		
+        <xs:schema>
+	    <xs:element name="tX2">
+		<xs:complexType>
+		    <xs:choice>
+			<xs:element name="0" />
+			<xs:element name="1" />
+	 	    </xs:choice>
+		</xs:complexType>
+	    </xs:element>
+        </xs:schema>
+	
+        <resources base="http://localhost/">
+		<resource uri="calculator.php">
+			<method name="GET" id="CalculatorGET">
+				<request>
+					<query_variable name="uri" />
+					<query_variable name="x2" type="tX2"/>
+					<query_variable name="xn"/>
+				</request>
+			</method>
+		</resource>
+	</resources>
+
+</application>
+}}}

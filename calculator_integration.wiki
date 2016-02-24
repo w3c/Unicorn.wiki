@@ -1,0 +1,58 @@
+= How to integrate the observer to Unicorn ? =
+ * In package '''''resource''''', modify '''''observers.list'''''.[[BR]]
+  
+  You have to add path to calculator contract (.wadl ans .rdf).
+  There is two ways to add this path :[[BR]]  
+  First way is to add directory path where wadl and rdf files are. Unicorn will automatically look for '''''observer.wadl''''' and '''''observer.rdf''''' files. [[BR]]
+  Second way is to add two paths : one for wadl file, another for rdf file.[[BR]]
+  In our case, we only add ''!http://localhost/calculator_contract'' because ours files are ''observer.wadl'' and ''observer.rdf''.
+
+ * In package '''''resources.tasklist''''', modify '''''tasklist.xml''''' and '''''tasklist.rdf'''''.[[BR]]
+
+
+'''tasklist.xml : add a new task ''calculator'''''. A task can be made of several observations. In our case, we have just one, the calculator observation. So between <subtasks>...</subtasks> tags, we have to define calculator observation with it mimetype and it priority (low, medium or high).
+Then, we have to define how parameters have to be displayed. For ''x2'' parameter, we want a checkbox with ''unchecked'' as default value.
+But remember, we have defined in observer.wadl file that parameter x2 accepts values 0 or 1, and here, there is a checkbox which can take value ''unchecked'' or ''on''. That's why we have to map parameters : ''unchecked'' value has to be linked to 0 and ''on'' value has to be linked to 1.
+{{{
+#!xml
+	<task id="calculator">
+		<subtasks>
+			<observation ref="calculator">
+				<handle mimetype="text/plain" priority="high" />
+			</observation>
+		</subtasks>
+
+                <parameters>
+			<parameter name="x2" type="checkbox" default="unchecked" ui="simple"> 
+
+				<value name="unchecked">
+					<mapped param="x2" observer="calculator" value="0" />
+				</value>
+				
+				<value name="on">
+					<mapped param="x2" observer="calculator" value="1" />
+				</value>
+			</parameter>
+		</parameters>
+	</task>
+}}}
+
+
+
+'''tasklist.rdf: add a new ucn:Task which references calculator ''task'''''. In this file we have to define give name description and parameters of the task.
+{{{
+#!xml
+	<ucn:Task ucn:reference="calculator">
+		<ucn:longName xml:lang="en">Calculator</ucn:longName>
+		<ucn:description xml:lang="en">An observer who evaluate simple arithmetic operations.</ucn:description>
+                <ucn:hasParameter>	
+			<ucn:CheckBox ucn:reference="x2" ucn:default="unchecked">
+				<ucn:longName xml:lang="en">x2</ucn:longName>
+				<ucn:longName xml:lang="fr">x2</ucn:longName>
+			</ucn:CheckBox>
+		</ucn:hasParameter>
+	</ucn:Task>
+}}}
+
+
+

@@ -1,0 +1,27 @@
+Updated AppC Checker WADL
+
+{{{
+<?xml version="1.0" encoding="utf-8"?>
+<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://research.sun.com/wadl/2006/10 wadl.xsd" xmlns="http://research.sun.com/wadl/2006/10">
+	<grammars/>
+	<resources base="http://qa-dev.w3.org/">
+		<resource path="appc">
+			<doc xml:lang="en" title="XHTML 1.0 Appendix C checker">A checker for the 
+				<a href="http://www.w=3.org/TR/xhtml1/#guidelines">HTML Compatibilty guidelines for XHTML 1.0</a></doc>
+			<doc xml:lang="fr" title="XHTML 1.0 Appendix C checker">Service de verification des 
+				<a href="http://www.w=3.org/TR/xhtml1/#guidelines">recommandations de compatibilité HTML pour XHTML 1.0</a></doc>
+			<method name="GET">
+				<request>
+					<param name="uri" type="xsd:anyURI" style="query">
+						<doc xml:lang="en" title="uri">uri of the resource to be checked </doc>
+					</param>
+					<param name="output" type="xsd:string" style="query" default="html" required="true">
+						<option value="html"/>
+						<option value="xml"/>
+					</param>
+				</request>
+			</method>
+		</resource>
+	</resources>
+</application>
+}}}

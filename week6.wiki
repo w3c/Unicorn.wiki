@@ -1,0 +1,23 @@
+ = WEEK 6 : 11/26/2007 -> 11/30/2007 = 
+
+
+----
+ * We have implemented a new class, !UnicornClient, to see results of a query in a console window without deploying WAR file on the server.
+ * We have modified !UnicornCall.java to enable multi-threading calls to observers. Now, for each priority, observations are made at the same time.
+ * To test multi-threading, we have created 3 observators, almost identical to calculator observator. The diference is that they "sleep" 5 seconds before doing tasks.
+'''Performance test''' : with multithreading, result of the 3 observations is returned in 10 seconds (about 20 seconds without multithreading).
+-----
+ * [wiki:week1 Week 1 (10/15/2007 -> 10/19/2007)]
+ * [wiki:week2 Week 2 (10/22/2007 -> 10/26/2007)]
+ * [wiki:week3 Week 3 (10/29/2007 -> 11/02/2007)]
+ * [wiki:week4 Week 4 (11/05/2007 -> 11/09/2007)]
+ * [wiki:week5 Week 5 (11/12/2007 -> 11/23/2007)]
+ * '''Week 6 (11/26/2007 -> 11/30/2007)'''
+ * [wiki:week7 Week 7 (12/03/2007 -> 12/07/2007)]
+ * [wiki:week8 Week 8 (12/10/2007 -> 12/14/2007)]
+ * [wiki:week9 Week 9 (12/17/2007 -> 12/21/2007)]
+ * [wiki:week10 Week 10 (01/07/2008 -> 01/11/2008)]
+ * [wiki:week11 Week 11 (01/14/2008 -> 01/18/2008)]
+ * [wiki:week12 Week 12 (01/21/2008 -> 01/25/2008 )]
+ * [wiki:week13 Week 13 (02/11/2008 -> 02/15/2008 )]
+ * [wiki:week14 Week 14 (02/18/2008 -> 02/22/2008 )]

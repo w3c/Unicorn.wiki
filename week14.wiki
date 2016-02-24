@@ -1,0 +1,70 @@
+'''Monday''' 
+
+ * Composition of new contracts : appc-checker-validator and markup-validator.
+
+
+'''generalize the output format'''
+
+ * In the past, the format of output is fixed by an schema: observationResponse.xsd. Now, we can customize output format, and we can also add a new parser for the new format. Actually, unicorn has only ones parser: org.w3c.unicorn.response.parser.DefaultParser for parsing an document observationResponse.
+
+ * From the point view of observer, 
+   The person who defnie the contract have to add a line in the contract:
+   {{{<doc title="typeResponse">format_de_JeanGui</doc>}}}
+ * From the point view of unnicorn developep
+   He has to map this format to on of parser of Unicorn by adding a line in {{{org.w3c.unicorn.responseParsers.properties}}}
+   {{{
+          format_de_JeanGui = org.w3c.unicorn.response.parser.JeanGuiParser
+   }}}
+   
+'''How does a Unicorn developer create a new parser?'''
+ * He create a new Java class which implements the org.w3c.unicorn.response.parser.ResponseParser interface
+ * Therefore, he must to create and to fill the {{{org.w3c.unicorn.response.Response}}} structure
+ * The {{{org.w3c.unicorn.response.Response}}} is much more simple than the old ObservationResponse structure, it can be describe by the follow hierarchy
+
+{{{
+<response>   
+  <uri>http://w3.org</uri>
+  <checkedby>http://jigsaw.w3.org/css-validator/</checkedby>
+  <version>css2</version>
+  <date>2008-02-18T09:4257Z</date>
+  <passed>true</passed>
+  
+  <result lang="en">
+    <uri>http://www.w3.org/StyleSheets/home.css</uri>
+    <info>
+      <message lang="en">The doc is valide</message>
+      <message lang="fr">pas encore traduit</message>
+      <longmessage>
+        <a></a>
+        <message>...</message>
+        <img />
+        <code>..</code>
+        ...
+      </longmessage>
+      ...
+    </info>
+    <error>
+      <message>...</message>
+      <longmessage>..</longmessage>
+      ...
+    </error>
+    <warning>
+      <message>...</message>
+      <longmessage>..</longmessage>
+      ...
+    </warning>
+    ...
+    <error>..</error>
+    <warning>..</warning>
+    <info>..</info>
+  </result>
+
+  <result lang="fr">
+    <uri>http://www.w3.org/StyleSheets/home-import.css</uri>
+    <error>...
+    <warning>...
+    <info>... 
+  </result>
+  
+</reponse>
+}}}

@@ -1,0 +1,22 @@
+== DefaultParser, the return :  ==
+
+Finally, I took the time to rewrite it from scratch and that helped a lot. 
+
+Remaining issues :[[BR]]
+
+- Text duplication when there's more than one Info block in a result '''Solved'''[[BR]]
+
+- Simple text after a Code block in a Longmessage appears as Code '''Solved'''[[BR]]
+
+- Some others combinations of blocks won't work '''Solved'''[[BR]]
+
+- In the errors, the Details... should be links '''Solved'''[[BR]]
+
+- Only text was taken into account for a block inside a block that's unsupported by Unicorn '''Solved'''
+
+
+== Jigsaw bugs ==
+
+- ISO encoding instead of UTF-8 '''Solved'''[[BR]]
+
+- Validation by file upload doesn't work (only on qa-dev) '''Solved'''

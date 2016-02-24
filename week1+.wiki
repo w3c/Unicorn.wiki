@@ -1,0 +1,38 @@
+New developer team working on the project :
+ - Jonathan Barouh
+ - Florent Batard
+
+1. Configuration of the environment [[BR]]
+2. Browse and understand the code and roadmap[[BR]]
+3. Creating the resources as wiki and so on[[BR]]
+4. Social tips : irc.w3.org:6665 #frenchies and #unicorn[[BR]]
+5. Useful links :
+ * [http://flyingman:8180/unicorn/en_index.html Current version of unicorn]
+ * [http://flyingman.sophia.w3.org/unicorn_doc/ Doxygen about unicorn]
+ * [http://www.w3.org/2006/09/28-qa-minutes Explanation about the code and packages]
+ * [http://www.w3.org/QA/Tools/Unicorn/ other tips about unicorn]
+6. CVS Resources:[[BR]]
+ ||Host CVS || dev.w3.org ||
+ ||directory || /sources/public/ ||
+ ||subdirectory || /2006/unicorn ||
+7. Machine deployment[[BR]]
+Each one of us has installed a tomcat5.5. However the main deployment machine for unicorn is flyingman:8180. Access by root@flyingman and RSA keys.
+
+8. HOW_TO Tutorial[[BR]]
+See the attachment for the new files created.[[BR]]
+The new contract was placed on our Apache web server[[BR]]
+The tasklist was replaced in unicorn deployed on the tomcat server[[BR]]
+The files calculator.php and test.txt was found in the tutorial and remained unchanged. We also placed it on our web server. [[BR]]
+
+9. Documentation of the unicorn code.[[BR]]
+We completed the javadoc for all the classes in the unicorn project.[[BR]]
+We restored the UTF-8 encoding for tasklist.rdf in order to place the french translation with accents.[[BR]]
+
+10. Code review with Jean-Gui
+
+11. We corrected the command line unicorn testing method. We actually changed the templates en_text10.vm and fr_text10.vm because the macro was malformed
+
+
+TODO :[[BR]]
+ * Complete the documentation
+ * Enhance the options for the taslkist

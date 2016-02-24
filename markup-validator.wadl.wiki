@@ -1,0 +1,123 @@
+= markup-validator.wadl =
+{{{
+<?xml version="1.0"  encoding="utf-8"?>
+<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://research.sun.com/wadl wadl.xsd" xmlns="http://research.sun.com/wadl"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<grammars>
+		<xs:schema>
+
+			<!-- REQUEST PARAMETERS -->
+
+			<xs:element name="tCharset">
+				<xs:complexType>
+					<xs:choice>
+						<xs:element name="(detect automatically)"/>
+						<xs:element name="utf-8" selected="selected"/>
+						<xs:element name="utf-16"/>
+						<xs:element name="iso-8859-1"/>
+						<xs:element name="iso-8859-2"/>
+						<xs:element name="iso-8859-3"/>
+						<xs:element name="iso-8859-4"/>
+						<xs:element name="iso-8859-5"/>
+						<xs:element name="iso-8859-6-i"/>
+						<xs:element name="iso-8859-7"/>
+						<xs:element name="iso-8859-8"/>
+						<xs:element name="iso-8859-8-i"/>
+						<xs:element name="iso-8859-9"/>
+						<xs:element name="iso-8859-10"/>
+						<xs:element name="iso-8859-13"/>
+						<xs:element name="iso-8859-14"/>
+						<xs:element name="iso-8859-15"/>
+						<xs:element name="iso-8859-16"/>
+						<xs:element name="us-ascii"/>
+						<xs:element name="euc-jp"/>
+						<xs:element name="shift_jis"/>
+						<xs:element name="iso-2022-jp"/>
+						<xs:element name="euc-kr"/>
+						<xs:element name="gb2312"/>
+						<xs:element name="gb18030"/>
+						<xs:element name="big5"/>
+						<xs:element name="tis-620"/>
+						<xs:element name="koi8-r"/>
+						<xs:element name="koi8-u"/>
+						<xs:element name="iso-ir-111"/>
+						<xs:element name="macintosh"/>
+						<xs:element name="windows-1250"/>
+						<xs:element name="windows-1251"/>
+						<xs:element name="windows-1252"/>
+						<xs:element name="windows-1253"/>
+						<xs:element name="windows-1254"/>
+						<xs:element name="windows-1255"/>
+						<xs:element name="windows-1256"/>
+						<xs:element name="windows-1257"/>
+					</xs:choice>
+				</xs:complexType>
+			</xs:element>
+
+			<xs:element name="tDoctype">
+				<xs:complexType>
+					<xs:choice>
+						<xs:element name="Inline"/>
+						<xs:element name="XHTML 1.1"/>
+						<xs:element name="XHTML Basic 1.0"/>
+						<xs:element name="XHTML 1.0 Strict"/>
+						<xs:element name="XHTML 1.0 Transitional"/>
+						<xs:element name="XHTML 1.0 Frameset"/>
+						<xs:element name="ISO/IEC 15445:2000 (&quot;ISO HTML&quot;)"/>
+						<xs:element name="HTML 4.01 Strict"/>
+						<xs:element name="HTML 4.01 Transitional"/>
+						<xs:element name="HTML 4.01 Frameset"/>
+						<xs:element name="HTML 3.2"/>
+						<xs:element name="HTML 2.0"/>
+						<xs:element name="MathML 2.0"/>
+						<xs:element name="XHTML 1.1 plus MathML 2.0"/>
+					</xs:choice>
+				</xs:complexType>
+			</xs:element>
+
+			<xs:element name="tOutput">
+				<xs:complexType>
+					<xs:choice>
+						<xs:element name="ucn"/>
+					</xs:choice>
+				</xs:complexType>
+			</xs:element>
+
+		</xs:schema>
+	</grammars>
+
+	<resources base="http://qa-dev.w3.org/wmvs/HEAD/">
+		<resource uri="check">
+			<method name="GET" id="MarkupValidationUri">
+				<request>
+					<query_variable name="url"/>
+					<query_variable name="charset" type="tCharset"/>
+					<query_variable name="doctype" type="tDoctype"/>
+					<query_variable name="output" fixed="ucn" type="tOutput" required="true" />
+				</request>
+			</method>
+
+			<method name="POST" id="MarkupValidationText">
+				<request>
+					<query_variable name="fragment"/>
+					<query_variable name="charset" type="tCharset"/>
+					<query_variable name="doctype" type="tDoctype"/>
+					<query_variable name="output" fixed="ucn" type="tOutput" required="true" />
+				</request>
+			</method>
+
+			<method name="POST" id="MarkupValidationFile">
+				<request>
+					<query_variable name="uploaded_file"/>
+					<query_variable name="charset" type="tCharset"/>
+					<query_variable name="doctype" type="tDoctype"/>
+					<query_variable name="output" fixed="ucn" type="tOutput" required="true" />
+				</request>
+			</method>
+		</resource>
+	</resources>
+
+</application>
+
+}}}

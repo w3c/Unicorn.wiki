@@ -1,0 +1,6 @@
+= Observer =
+An observer is composed of two parts:
+
+ * a RESTful Web Service capable of sending results in a [Documentation/Observer/Response format that Unicorn can understand]
+
+ * a file describing the service's capabilities (called [Documentation/Observer/Contract the contract])

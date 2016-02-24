@@ -1,0 +1,19 @@
+= Download and Install Unicorn =
+The source code for the [http://validator.w3.org/unicorn Unicorn] is available under the terms of the [http://www.w3.org/Consortium/Legal/copyright-software W3C Software License].
+
+=== Browse the source code ===
+If you just want to glance at the code, or see its revision history, you can [source:/ browse it on the web].
+
+=== Download the source code ===
+The code is only available for download from the [https://dvcs.w3.org/hg/unicorn Mercurial repository]. To download it, use the command
+
+{{{
+hg clone https://dvcs.w3.org/hg/unicorn
+}}}
+
+== Compile Unicorn ==
+To compile Unicorn easily, Apache Ant and Ivy are required.
+From Unicorn's directory, run:
+{{{
+ant retrieve default_conf war
+}}}
