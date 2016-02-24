@@ -1,8 +1,8 @@
-= Unicorn Architecture Overview = #section_title
+= Unicorn Architecture Overview =
 
 == Observation Sequence ==
 
-[[Image(Unicorn_flow_basic.png)]]
+[[Unicorn_flow_basic.png]]
 
 The basic mechanism of Unicorn is thus: after receiving a request  from a user (via The Unicorn User Interface), the Unicorn Framework creates and sends a sequence of ''observation  requests'' to a number of observers.
 
@@ -16,11 +16,11 @@ The framework gathers and processes all observation responses, and  displays the
 
 It uses ''Tasks'' such as "validation", "conformance checking" or "check for broken links". Each task is  internally known by the framework as a sequence of observations, with different priorities given to different  observations. If a high level priority observation returns one or more errors (e.g a well-formedness error or invalid  markup), lower priority observations  will not be requested, and the user will only be sent the results of  the observations already processed.
 
-[[Image(Unicorn_flow_tasks.png)]]
+[[Unicorn_flow_tasks.png]]
 
 The schema above shows how the tasks result in observations for an  online Web document. Unicorn can also handle Upload or Direct input of a Web document - in which case, Unicorn will  attach the document to its observation  requests to each observer.
 
-[[Image(Unicorn_flow_tasks2.png)]]
+[[Unicorn_flow_tasks2.png]]
 
 Unicorn can also serve as a "proxy" for observers that do not support  all three (URI, Upload, Direct Input) methods. For example, if Unicorn is given a resource via Direct Input, and needs  to send it to an observer which does not support this method but supports the upload method, Unicorn will create an  upload request and send that to the observer.
 
@@ -40,4 +40,4 @@ Unicorn understands observation responses made in a language specificed in the [
 
 == Templates for UI and Results display ==
 
-[[Image(Unicorn_flow_templates.png)]]
+[[Unicorn_flow_templates.png]]
