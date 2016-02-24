@@ -38,6 +38,6 @@ Depending on the type we need to care about several types of condition including
 We need to apply a condition on a Response object while the multi-threading.[[BR]]
 ----
 TODO : 
- * condition
- *  check the mimetype observer
- * check the schema http://www.w3.org/2008/03/validators-chart.png
+* condition
+*  check the mimetype observer
+* check the schema http://www.w3.org/2008/03/validators-chart.png

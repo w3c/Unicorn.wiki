@@ -8,14 +8,14 @@ The observer parts will remain unchanged for now except for the priority attribu
 '''We can delete the priority attribute in handle mimetype'''[[BR]]
 
 '''A routine node to define the sequence to execute for this task :'''[[BR]]
- * Conditions are called using XPATH and refers to condition section
- * exec will execute the observer specified. As we call it with XPATH we can define a observation or a task -> inclusion of tasks -> recursivity
+* Conditions are called using XPATH and refers to condition section
+* exec will execute the observer specified. As we call it with XPATH we can define a observation or a task -> inclusion of tasks -> recursivity
 '''This routine node will replace the current subtask node.'''[[BR]]
 We could have several routines : for example for the general conformance which would check : 
- * semantic web
- * page weight
- * browser compatibility
- * orthograph checker
+* semantic web
+* page weight
+* browser compatibility
+* orthograph checker
 We could instance some priorities on these check in order to make different subroutines depending on the preference
 An algorithm that first cares about page weight for the busy server. Another with semantic web... and so on! Dunno if my example is still good enough but i'm trying hard here!! :P
 
@@ -46,10 +46,10 @@ The if tag might become so big when we want several doctypes and mediatypes. How
 You can see the third idea to have more details.
 [[BR]][[BR]]
 '''A cond will be placed here to be used in if command. It returns a boolean :'''[[BR]]
- * id to help calling the condition
- * result to know if we want it to pass or to fail
- * the list of doctypes that we want in it
- * the list of mediatypes we're looking for
+* id to help calling the condition
+* result to know if we want it to pass or to fail
+* the list of doctypes that we want in it
+* the list of mediatypes we're looking for
 
 {{{
 <conds>
@@ -68,8 +68,8 @@ You can see the third idea to have more details.
 Conds can be used in order to do the multi-threading. In the previous version there was 3 types of priority. To insert the multi-threading they just ran all the tasks which belonged to the same priority in a map. As the maps will disappear in the new version as well as the priorities, we thought this node conds would be an good way to deal with multi-threading. We can multi-thread easily all the sub-nodes defined in conds.
 [[BR]][[BR]]
 '''An outputseq will be placed to know the order of the output result display sequence  :'''[[BR]]
- * id to give the order
- * and the name of the observation to display
+* id to give the order
+* and the name of the observation to display
 This is to improve in order to check that it's well formed. For instance we shouldn't ask to display an observer that haven't been called due to conditional checking.
 
 {{{

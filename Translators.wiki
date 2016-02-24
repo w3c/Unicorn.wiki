@@ -3,221 +3,221 @@
 Many thanks to all the people who have helped to translate the Unicorn interface! Learn how you can [http://validator.w3.org/unicorn/translations help make Unicorn available in your language].
 
 == Arabic ==
- * Hassan Mohamad
+* Hassan Mohamad
 == Bulgarian ==
- * Васил Рангелов
- * Borislav
- * Ishi
- * Nikolay Gramatikov
- * Svilen Popov
+* Васил Рангелов
+* Borislav
+* Ishi
+* Nikolay Gramatikov
+* Svilen Popov
 == Buccaneer ==
- * Capt'n Jack Rue-hell
+* Capt'n Jack Rue-hell
 == Catalan ==
- * Ernest
- * Marc
- * Ramon Vilar Gavaldà
- * Toni Hermoso Pulido
- * Vicent Ibáñez
+* Ernest
+* Marc
+* Ramon Vilar Gavaldà
+* Toni Hermoso Pulido
+* Vicent Ibáñez
 == Croatian ==
- * Juraj Hilje
+* Juraj Hilje
 == Czech ==
- * Jakub Kottnauer
- * Jan
- * Pavel Franc
- * Petr Tomasek
- * Petr Vacek
- * Tomáš Kavalek
- * Tomáš Maleček
+* Jakub Kottnauer
+* Jan
+* Pavel Franc
+* Petr Tomasek
+* Petr Vacek
+* Tomáš Kavalek
+* Tomáš Maleček
 == Danish ==
- * Allan Kimmer Jensen
- * Jonathan Stein
- * Lasse Havelund
- * Magnus Bidstrup
- * René Mølskov
- * Esben
+* Allan Kimmer Jensen
+* Jonathan Stein
+* Lasse Havelund
+* Magnus Bidstrup
+* René Mølskov
+* Esben
 == German ==
- * Andreas Kuckartz
- * Bastian Gauwitz
- * Ch. Feiler
- * Falk Wussow
- * Frank Billing
- * Heiko Metzger
- * Julien Schmidt
- * Maria Schiewe
- * Philipp
- * Rigo Wenning
- * Seifried Stefan
- * Ruhland Matthias
+* Andreas Kuckartz
+* Bastian Gauwitz
+* Ch. Feiler
+* Falk Wussow
+* Frank Billing
+* Heiko Metzger
+* Julien Schmidt
+* Maria Schiewe
+* Philipp
+* Rigo Wenning
+* Seifried Stefan
+* Ruhland Matthias
 == Esperanto ==
- * Dominique Pellé
- * Felipe Castro
- * Joop Eggen
- * Keith Bowes
- * Lucas Larson
+* Dominique Pellé
+* Felipe Castro
+* Joop Eggen
+* Keith Bowes
+* Lucas Larson
 == Spanish ==
- * Andrés Bustamante
- * Bruno Rico
- * Claudio Segovia
- * Fabián A. Delgado G.
- * Francisco Blanchart
- * Guillermo Jimenez
- * Martin Alvarez-Espinar
- * Francisco Blanchart
- * Miguel Carro
+* Andrés Bustamante
+* Bruno Rico
+* Claudio Segovia
+* Fabián A. Delgado G.
+* Francisco Blanchart
+* Guillermo Jimenez
+* Martin Alvarez-Espinar
+* Francisco Blanchart
+* Miguel Carro
 == Estonian ==
- * Hannes Kiivet
- * nick
+* Hannes Kiivet
+* nick
 == Persian ==
- * KaVeH
- * Parham
+* KaVeH
+* Parham
 == Finnish ==
- * Mikko Uuksulainen
- * Olli Petri Koponen
- * Risto Välimäki
- * Pekka Suomalainen-Kettunen
+* Mikko Uuksulainen
+* Olli Petri Koponen
+* Risto Välimäki
+* Pekka Suomalainen-Kettunen
 == French ==
- * Jean-Guilhem Rouel
- * Thomas Gambet
- * Jon Hjerting
- * Pierre Rudloff
- * Vivien Lacourba
- * Christophe Jacquet
- * Abel Derderian
+* Jean-Guilhem Rouel
+* Thomas Gambet
+* Jon Hjerting
+* Pierre Rudloff
+* Vivien Lacourba
+* Christophe Jacquet
+* Abel Derderian
 == Galician ==
- * vifito
- * Tomás Vilariño
+* vifito
+* Tomás Vilariño
 == Hebrew ==
- * Itamar Manosevitch איתמר מנוסביץ
- * Or
- * Renana Yacobi
- * Shlomi
- * Tsahi
- * איתי ויג
+* Itamar Manosevitch איתמר מנוסביץ
+* Or
+* Renana Yacobi
+* Shlomi
+* Tsahi
+* איתי ויג
 == Hindi ==
- * Dirje Welry
+* Dirje Welry
 == Croatian ==
- * Juraj Hilje
+* Juraj Hilje
 == Hungarian ==
- * Kiss Tamás Gábor
- * Kolozsi István
- * Thomas Kiss
- * ucsendre
- * Zsolt Lauter
+* Kiss Tamás Gábor
+* Kolozsi István
+* Thomas Kiss
+* ucsendre
+* Zsolt Lauter
 == Indonesian ==
- * Dani Iswara
- * John
- * Bayu Aditya H
- * harimurti
+* Dani Iswara
+* John
+* Bayu Aditya H
+* harimurti
 == Italian ==
- * Andrea Gressani
- * Davide Negrini
- * Roberto Scano
- * Walter Raponi
+* Andrea Gressani
+* Davide Negrini
+* Roberto Scano
+* Walter Raponi
 == Icelandic ==
- * Stefán Örvar Sigmundsson
+* Stefán Örvar Sigmundsson
 == Greek ==
- * Spyridon Lazarou
+* Spyridon Lazarou
 == Japanese ==
- * Hirotaka Nakajima
- * Masataka Yakura
- * Naoya Niwa
- * Yoshiki
- * Yudai Iwasaki
+* Hirotaka Nakajima
+* Masataka Yakura
+* Naoya Niwa
+* Yoshiki
+* Yudai Iwasaki
 == Korean ==
- * Hooney Jo
- * Hyeonseok Shin
- * Kangchan
- * Leslie
- * Sangwhan Moon
- * Sergei Kim
+* Hooney Jo
+* Hyeonseok Shin
+* Kangchan
+* Leslie
+* Sangwhan Moon
+* Sergei Kim
 == l33t ==
- * Jean-Guilhem Rouel
+* Jean-Guilhem Rouel
 == lolcat ==
- * Amy (friskers) VdH
+* Amy (friskers) VdH
 == Lithuanian ==
- * le_paf
- * Mantas Povilaitis
- * Rytis Slatkevičius
+* le_paf
+* Mantas Povilaitis
+* Rytis Slatkevičius
 == Latvian ==
- * Mārtiņš
- * Zintis Zilbers
+* Mārtiņš
+* Zintis Zilbers
 == Norwegian Bokmål ==
- * Jon Hjerting
- * Ruben Vådahl
+* Jon Hjerting
+* Ruben Vådahl
 == Dutch ==
- * Bert Bos
- * Evert Etienne
- * Fons Kuijk
- * Johan
- * Patrick Uiterwijk
+* Bert Bos
+* Evert Etienne
+* Fons Kuijk
+* Johan
+* Patrick Uiterwijk
 == Polish ==
- * Chris Trynkiewicz
- * Krzyszfof Jasiak
- * Maciej "Sobak" Sobaczewski
- * Marta Gryszko
- * mYs
- * Przemek
- * Tavaro
+* Chris Trynkiewicz
+* Krzyszfof Jasiak
+* Maciej "Sobak" Sobaczewski
+* Marta Gryszko
+* mYs
+* Przemek
+* Tavaro
 == Portuguese ==
- * Daniel Caceiro Aversari
- * Edgar Muriel
- * Eldon L Mello Junior
- * Heverton Carneiro
- * Jeronimo Fagundes
- * Livia Gabos
- * Mauricio S. T. de Nóbrega
- * Carlos Eduardo Dutra Brum
- * Marcelo Prado
+* Daniel Caceiro Aversari
+* Edgar Muriel
+* Eldon L Mello Junior
+* Heverton Carneiro
+* Jeronimo Fagundes
+* Livia Gabos
+* Mauricio S. T. de Nóbrega
+* Carlos Eduardo Dutra Brum
+* Marcelo Prado
 == Romansh ==
- * Ionut Gaman
+* Ionut Gaman
 == Romanian ==
- * Alexandru Georoceanu
- * Radu
- * Fineas Gavre
+* Alexandru Georoceanu
+* Radu
+* Fineas Gavre
 == Russian ==
- * Alexey Denisyuk
- * Anton
- * Dmitry
- * Filakhtov aka Greshnik
- * Fl
- * gafar
- * Sergey putnik Leschina
- * Kirill Danshin
+* Alexey Denisyuk
+* Anton
+* Dmitry
+* Filakhtov aka Greshnik
+* Fl
+* gafar
+* Sergey putnik Leschina
+* Kirill Danshin
 == Slovak ==
- * Pavol Ďuroska
- * Stano
+* Pavol Ďuroska
+* Stano
 == Slovenian ==
- * Domen
+* Domen
 == Swedish ==
- * Christoffer
- * Magne Andersson
- * Nisse Engström
- * Olle Jonsson
- * Olle Olsson
- * Dan Marberg
+* Christoffer
+* Magne Andersson
+* Nisse Engström
+* Olle Jonsson
+* Olle Olsson
+* Dan Marberg
 == Telugu ==
- * Satyanarayana Juthuga
- * Veeven
+* Satyanarayana Juthuga
+* Veeven
 == Thai ==
- * alisa
- * kazama
- * Walter Raponi
+* alisa
+* kazama
+* Walter Raponi
 == Turkish ==
- * Mustafa Gülsün
- * Ömer Çebi
+* Mustafa Gülsün
+* Ömer Çebi
 == Ukrainian ==
- * Valerii
- * Олег
+* Valerii
+* Олег
 == Simplified Chinese ==
- * Cui Mingda
- * Jerry Shum
- * Mach
- * lan
- * Blutrex Rebile
+* Cui Mingda
+* Jerry Shum
+* Mach
+* lan
+* Blutrex Rebile
 == Traditional Chinese ==
- * Bruce
- * Jerry Shum
- * othree
- * 呂康豪 Kanghao Lu
+* Bruce
+* Jerry Shum
+* othree
+* 呂康豪 Kanghao Lu
 == Vietnamese ==
- * Vũ Đắc Hoàng Ân
+* Vũ Đắc Hoàng Ân

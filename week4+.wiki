@@ -12,14 +12,14 @@ The problem is that the ucn output on the validator are w3.org ... and it doesn'
 We cared about the new schema in order to enhance it and use it in XMLBeans
 You can find the schema attached in this page.[[BR]][[BR]]
 List of classes to change only to adapt the tasklist to XMLBeans :
- * UnicornCall --> call the task depending on the priority --> to change with the different level of execution
- * IndexGenerator --> Generate the indexes, with some priorities parameters, rest should remain unchanged
- * RequestList --> Get the request depending on the priorities
- * Observation --> Get the observer with its priority
- * RDFUnmarshallerjena --> a single reference to priority index
- * TasklistUnmarshallerJAXB -->All deprecated because of JAXB
- * Parameter --> Use the Ui parameter of the tasklist
- * ParameterFactory --> Use the TParamType of the tasklist --> can improve the textfield ... etc..
+* UnicornCall --> call the task depending on the priority --> to change with the different level of execution
+* IndexGenerator --> Generate the indexes, with some priorities parameters, rest should remain unchanged
+* RequestList --> Get the request depending on the priorities
+* Observation --> Get the observer with its priority
+* RDFUnmarshallerjena --> a single reference to priority index
+* TasklistUnmarshallerJAXB -->All deprecated because of JAXB
+* Parameter --> Use the Ui parameter of the tasklist
+* ParameterFactory --> Use the TParamType of the tasklist --> can improve the textfield ... etc..
 
 I guess we'll have to add some too in order to implement the new functionnalities. [[BR]]
 In order to match with XMLbeans philosophy we had to add extra child nodes in cond node in order to get the inner text. Indeed XmlBeans doesn't like nodes with attribute and inner text at same. If we would have done so , the generated classes couldn't access to the inner text of the node. Therefore we created these extra nodes.
@@ -32,7 +32,7 @@ We could change that into execution level.[[BR]]
 In the tasklist we can perform a pre-formatting to replace all the occurences of subtasks inside a task[[BR]]
 That will simplifies the mechanism or recursion ( tkz Jean-Gui ;) ) [[BR]][[BR]]
 The '''current debate''' inside the trainees is '''how to replace the current priority system with a level of execution'''.[[BR]]
- * '''First solution''' : We could build a n-ary tree. We would have a NODE which is a list of <exec> and a list of <if> for each execution level. The <if> datatype will contain a condition to check and a reference to NODE if the cond pass and a reference to a NODE if the condition fails (to simulate the else).
+* '''First solution''' : We could build a n-ary tree. We would have a NODE which is a list of <exec> and a list of <if> for each execution level. The <if> datatype will contain a condition to check and a reference to NODE if the cond pass and a reference to a NODE if the condition fails (to simulate the else).
 {{{
 Node {
  int execution_level;
@@ -57,13 +57,13 @@ We'll also have to change all the references to priorities and find a new system
     * Find a way to replace smartly the occurences of Priorities in others classes (execution level if we can)
     * Adapt the Parameter and ParameterFactory with the new enumeration tUi
 [[BR]]
- * '''Second solution''' : do it sequentially. Once we replaced the subtasks we just parse the resulting tasklist and execute all the <exec> tag at the same level at the same time
+* '''Second solution''' : do it sequentially. Once we replaced the subtasks we just parse the resulting tasklist and execute all the <exec> tag at the same level at the same time
   * impossible to implement and poor in a term of performance 
 
- * '''Third solution''' : Pre process the XML of the tasklist and create a fake-compiler to process this XML as it looks like a programming language.
+* '''Third solution''' : Pre process the XML of the tasklist and create a fake-compiler to process this XML as it looks like a programming language.
   * Might be sooo heavy to settle just to process some <Ifs>... then we gave up. Might be a good idea for more complex systems
 
  = Features to commit on dev = 
- * Should we commit the observationresponse performed with XMLBeans and introduce therefore the new librairies ? yes
- * Should we commit the various tests we've done about XMLBeans , JigSawTest and the taslkist schema generated sources ? yes
+* Should we commit the observationresponse performed with XMLBeans and introduce therefore the new librairies ? yes
+* Should we commit the various tests we've done about XMLBeans , JigSawTest and the taslkist schema generated sources ? yes
 

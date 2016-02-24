@@ -7,14 +7,14 @@ To learn more : [http://www.w3.org/QA/Tools/Unicorn/contract/]
 = observer.wadl =
 
 An xml file which has to be validated by the schema [wiki:observer-response.xsd]. This file tells to Unicorn 
- * what are possible input methods of the observer (input by URI?, by text? or by file?)
- * what are possible parameters for each input method
- * what is the type of the parameters
+* what are possible input methods of the observer (input by URI?, by text? or by file?)
+* what are possible parameters for each input method
+* what is the type of the parameters
 
 Some examples:
- * [wiki:appc-checker.wadl]
- * [wiki:css-validator.wadl]
- * [wiki:markup-validator.wadl]
+* [wiki:appc-checker.wadl]
+* [wiki:css-validator.wadl]
+* [wiki:markup-validator.wadl]
 
 This contract usually has 2 main parts:
 {{{
@@ -74,9 +74,9 @@ This contract usually has 2 main parts:
 
 == Explanation ==
 
- * The first part defines a complex type tX2. A tX2 type can take only two values, 0 or 1.
- * Inside <resources>..</ressources> tags, we define several ressources of our observer. In our case, we have just one resource, calculator.php, based on ''!http://localhost/'' (Full path of our observer will be ''!http://localhost/calculator.php'').
- * Our observer have only one input method (read from an URI), so we have to define the only one entry <method>..</method>
+* The first part defines a complex type tX2. A tX2 type can take only two values, 0 or 1.
+* Inside <resources>..</ressources> tags, we define several ressources of our observer. In our case, we have just one resource, calculator.php, based on ''!http://localhost/'' (Full path of our observer will be ''!http://localhost/calculator.php'').
+* Our observer have only one input method (read from an URI), so we have to define the only one entry <method>..</method>
  There are two attributes for the tag <method> : 
    * name : GET or POST.
    * id : method's key name. We'll use this id in observer.rdf.

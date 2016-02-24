@@ -7,10 +7,10 @@ New developer team working on the project :
 3. Creating the resources as wiki and so on[[BR]]
 4. Social tips : irc.w3.org:6665 #frenchies and #unicorn[[BR]]
 5. Useful links :
- * [http://flyingman:8180/unicorn/en_index.html Current version of unicorn]
- * [http://flyingman.sophia.w3.org/unicorn_doc/ Doxygen about unicorn]
- * [http://www.w3.org/2006/09/28-qa-minutes Explanation about the code and packages]
- * [http://www.w3.org/QA/Tools/Unicorn/ other tips about unicorn]
+* [http://flyingman:8180/unicorn/en_index.html Current version of unicorn]
+* [http://flyingman.sophia.w3.org/unicorn_doc/ Doxygen about unicorn]
+* [http://www.w3.org/2006/09/28-qa-minutes Explanation about the code and packages]
+* [http://www.w3.org/QA/Tools/Unicorn/ other tips about unicorn]
 6. CVS Resources:[[BR]]
  ||Host CVS || dev.w3.org ||
  ||directory || /sources/public/ ||
@@ -34,5 +34,5 @@ We restored the UTF-8 encoding for tasklist.rdf in order to place the french tra
 
 
 TODO :[[BR]]
- * Complete the documentation
- * Enhance the options for the taslkist
+* Complete the documentation
+* Enhance the options for the taslkist

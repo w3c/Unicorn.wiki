@@ -82,10 +82,10 @@ echo '<?xml version="1.0" encoding="UTF-8"?>';
 
 == Explanation ==
 
- * Input: 
+* Input: 
   * the parameter uri = path to your text file what is accessible by your server
   * the parameter x2 = 0/1: double the results 
- * Output: a observer-reponse which expose all possible calculation result in the file
- * Test: http://flyingman.sophia.w3.org/calculator.php?uri=http://flyingman.sophia.w3.org/test.txt&x2=1
+* Output: a observer-reponse which expose all possible calculation result in the file
+* Test: http://flyingman.sophia.w3.org/calculator.php?uri=http://flyingman.sophia.w3.org/test.txt&x2=1
 
 

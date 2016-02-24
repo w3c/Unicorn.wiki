@@ -1,7 +1,7 @@
 Three main tasks : 
- * [wiki:week2+ Enchance the tasklist to find the optimal version]
- * Install XMLBeans under eclipse to replace Jaxb :
- * Installing and testing with Jigsaw
+* [wiki:week2+ Enchance the tasklist to find the optimal version]
+* Install XMLBeans under eclipse to replace Jaxb :
+* Installing and testing with Jigsaw
 
 This part will be devoted to the change from jaxb to XMLBeans.[[BR]]
 In order to test that XMLBeans works under Jigsaw we 'll install jigsaw server and run several tests.[[BR]]
@@ -38,10 +38,10 @@ We had some problems configuring XMLBeans in order to launch it. Once the schema
 [[BR]]
 The test under jigsaw was successful so we'll now begin to replace all the occurrence of jaxb in unicorn.[[BR]][[BR]]
 '''We have 2 problems currently in the first part of change for observation response ''':
- * Date problems. The date we catch doesn't fit in Calendar java Type :
+* Date problems. The date we catch doesn't fit in Calendar java Type :
    * Invalid date value: 2008-07-03T06:5459Z   XmlObjectBase$ValueOutOfRangeValidationContext
    * '''Solved by changing the bad format in CSS validator'''
- * The Longmessage doesn't include a content attribute like before so we have to manage it in an other way now.
+* The Longmessage doesn't include a content attribute like before so we have to manage it in an other way now.
    * Same for A and Code tag
    * '''We solved it using XMLCursor to parse all the results''' : [http://xmlbeans.apache.org/documentation/tutorial_getstarted.html Here] for the XMLCursor in XMLBeans at the bottom of the page.[[BR]]
 You can check the comments in the code for more details.

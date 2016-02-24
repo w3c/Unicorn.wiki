@@ -1,5 +1,5 @@
 = How to integrate the observer to Unicorn ? =
- * In package '''''resource''''', modify '''''observers.list'''''.[[BR]]
+* In package '''''resource''''', modify '''''observers.list'''''.[[BR]]
   
   You have to add path to calculator contract (.wadl ans .rdf).
   There is two ways to add this path :[[BR]]  
@@ -7,7 +7,7 @@
   Second way is to add two paths : one for wadl file, another for rdf file.[[BR]]
   In our case, we only add ''!http://localhost/calculator_contract'' because ours files are ''observer.wadl'' and ''observer.rdf''.
 
- * In package '''''resources.tasklist''''', modify '''''tasklist.xml''''' and '''''tasklist.rdf'''''.[[BR]]
+* In package '''''resources.tasklist''''', modify '''''tasklist.xml''''' and '''''tasklist.rdf'''''.[[BR]]
 
 
 '''tasklist.xml : add a new task ''calculator'''''. A task can be made of several observations. In our case, we have just one, the calculator observation. So between <subtasks>...</subtasks> tags, we have to define calculator observation with it mimetype and it priority (low, medium or high).

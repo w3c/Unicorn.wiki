@@ -5,8 +5,8 @@ The tutorial will focus on a service that performs simple arithmetic operations.
 
 The observer will only accept URLs to documents described as follows:
 
- * Mime-Type: text/plain
- * Format:
+* Mime-Type: text/plain
+* Format:
    * one expression per line
    * An expression is composed of numbers, simple operators (+,-,*,/) and brackets, that can be combined using the regular arithmetic grammar
 

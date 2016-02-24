@@ -6,14 +6,14 @@
 
 Language of the output template is now based on ucn_lang (hidden parameter of the form) and Accept-Language. The ucn_lang is the most priority
 
- * A set of available languages (of templates) is added in Framework.java
- * In the !FirstServlet.java, we iterate the Accept-Language (string in the format of "fr-fr,fr;q=0.8,en-us;q=0.5,en;q=0.3") to find the first avaiable language in the set.
+* A set of available languages (of templates) is added in Framework.java
+* In the !FirstServlet.java, we iterate the Accept-Language (string in the format of "fr-fr,fr;q=0.8,en-us;q=0.5,en;q=0.3") to find the first avaiable language in the set.
 
 Problem of !UnicornClient (Unicorn local):
- * some observers such as CSS Validator supports the !DirectInput, but it's not the case of Calculator. That's means the CSS Validator know validating the value of a parameter (for eg: ".X{color:blue}"), but Calculator only knows validating a links (URI Input). Therefore, using Calculator to validate a local file is impossible.
- * Only one solution to validate a local file with Calculator: publish the file to a server then throw its URI to Calculator.php
- * Actually !FirstServlet uses the same mechanism, the content of the localfile will be copy to a temporary file on the flyingman server, then the URI'll be threw to Calculator.php
- * Unlike the servlet context, !UnicornClient (local unicorn) doesn't have any right to access to the flyingman server, or right to create file on this server.
+* some observers such as CSS Validator supports the !DirectInput, but it's not the case of Calculator. That's means the CSS Validator know validating the value of a parameter (for eg: ".X{color:blue}"), but Calculator only knows validating a links (URI Input). Therefore, using Calculator to validate a local file is impossible.
+* Only one solution to validate a local file with Calculator: publish the file to a server then throw its URI to Calculator.php
+* Actually !FirstServlet uses the same mechanism, the content of the localfile will be copy to a temporary file on the flyingman server, then the URI'll be threw to Calculator.php
+* Unlike the servlet context, !UnicornClient (local unicorn) doesn't have any right to access to the flyingman server, or right to create file on this server.
 
 
 == Tuesday ==
@@ -21,38 +21,38 @@ In firstServlet.java, we have used getHeader("Accept-Language") of HttpServletRe
 It was a error because the list is not necessarily sorted by priority. So we have to use getLocales() method to have a sorted list of languages.
 
 
- * About simplification of contracts
+* About simplification of contracts
 
 We have studied the new version of WADL schema. It seems to be possible to put all data of the RDF file in the WADL file.
 At the present time, there is no official WADL parser, so the idea is to modify WADLUnmarshallerXPath.java to get the informations of the new WADL file.
 
 == Wednesday, Thursday ==
 
- * Composition of css-validator.wadl (based on css-validator written by Olivier) which contains informations of css-validator.rdf.
- * Total modification of wadl parser (WADLUnmarshallerXPath.java)
- * Modification of Framework.java to fill information of observers with wadl file.
- * Modification of !CallParameter.java to add new attributes corresponding to attributes of wadl file.
+* Composition of css-validator.wadl (based on css-validator written by Olivier) which contains informations of css-validator.rdf.
+* Total modification of wadl parser (WADLUnmarshallerXPath.java)
+* Modification of Framework.java to fill information of observers with wadl file.
+* Modification of !CallParameter.java to add new attributes corresponding to attributes of wadl file.
 
 == Friday ==
 
- * Correction of some bugs
- * Tests of Unicorn with the new CSS validator contract : it seems to work correctly. 
- * [wiki:old_css_validator_contract Old CSS validator contract] 
- * [wiki:new_css_validator_contract New CSS validator contract]
+* Correction of some bugs
+* Tests of Unicorn with the new CSS validator contract : it seems to work correctly. 
+* [wiki:old_css_validator_contract Old CSS validator contract] 
+* [wiki:new_css_validator_contract New CSS validator contract]
 
 
 -----
- * [wiki:week1 Week 1 (10/15/2007 -> 10/19/2007)]
- * [wiki:week2 Week 2 (10/22/2007 -> 10/26/2007)]
- * [wiki:week3 Week 3 (10/29/2007 -> 11/02/2007)]
- * [wiki:week4 Week 4 (11/05/2007 -> 11/09/2007)]
- * [wiki:week5 Week 5 (11/12/2007 -> 11/23/2007)]
- * [wiki:week6 Week 6 (11/26/2007 -> 11/30/2007)]
- * [wiki:week7 Week 7 (12/03/2007 -> 12/07/2007)]
- * [wiki:week8 Week 8 (12/10/2007 -> 12/14/2007)]
- * [wiki:week9 Week 9 (12/17/2007 -> 12/21/2007)]
- * [wiki:week10 Week 10 (01/07/2008 -> 01/11/2008)]
- * [wiki:week11 Week 11 (01/14/2008 -> 01/18/2008)]
- * [wiki:week12 Week 12 (01/21/2008 -> 01/25/2008)]
- * '''Week 13 (02/11/2008 -> 02/15/2008)'''
- * [wiki:week14 Week 14 (02/18/2008 -> 02/22/2008 )]
+* [wiki:week1 Week 1 (10/15/2007 -> 10/19/2007)]
+* [wiki:week2 Week 2 (10/22/2007 -> 10/26/2007)]
+* [wiki:week3 Week 3 (10/29/2007 -> 11/02/2007)]
+* [wiki:week4 Week 4 (11/05/2007 -> 11/09/2007)]
+* [wiki:week5 Week 5 (11/12/2007 -> 11/23/2007)]
+* [wiki:week6 Week 6 (11/26/2007 -> 11/30/2007)]
+* [wiki:week7 Week 7 (12/03/2007 -> 12/07/2007)]
+* [wiki:week8 Week 8 (12/10/2007 -> 12/14/2007)]
+* [wiki:week9 Week 9 (12/17/2007 -> 12/21/2007)]
+* [wiki:week10 Week 10 (01/07/2008 -> 01/11/2008)]
+* [wiki:week11 Week 11 (01/14/2008 -> 01/18/2008)]
+* [wiki:week12 Week 12 (01/21/2008 -> 01/25/2008)]
+* '''Week 13 (02/11/2008 -> 02/15/2008)'''
+* [wiki:week14 Week 14 (02/18/2008 -> 02/22/2008 )]

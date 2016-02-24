@@ -13,17 +13,17 @@ Olivier Thereaux has written new WADL files for the [wiki:updatedCSSVAlidatorWAD
 About wadl parse, we've asked to Marc Hadley by email if there is a functionnal parser ready. We are waiting his response.
 
 -----
- * [wiki:week1 Week 1 (10/15/2007 -> 10/19/2007)]
- * [wiki:week2 Week 2 (10/22/2007 -> 10/26/2007)]
- * [wiki:week3 Week 3 (10/29/2007 -> 11/02/2007)]
- * [wiki:week4 Week 4 (11/05/2007 -> 11/09/2007)]
- * [wiki:week5 Week 5 (11/12/2007 -> 11/23/2007)]
- * [wiki:week6 Week 6 (11/26/2007 -> 11/30/2007)]
- * [wiki:week7 Week 7 (12/03/2007 -> 12/07/2007)]
- * [wiki:week8 Week 8 (12/10/2007 -> 12/14/2007)]
- * [wiki:week9 Week 9 (12/17/2007 -> 12/21/2007)]
- * [wiki:week10 Week 10 (01/07/2008 -> 01/11/2008)]
- * [wiki:week11 Week 11 (01/14/2008 -> 01/18/2008)]
- * '''Week 12 (01/21/2008 -> 01/25/2008)'''
- * [wiki:week13 Week 13 (02/11/2008 -> 02/15/2008)]
- * [wiki:week14 Week 14 (02/18/2008 -> 02/22/2008 )]
+* [wiki:week1 Week 1 (10/15/2007 -> 10/19/2007)]
+* [wiki:week2 Week 2 (10/22/2007 -> 10/26/2007)]
+* [wiki:week3 Week 3 (10/29/2007 -> 11/02/2007)]
+* [wiki:week4 Week 4 (11/05/2007 -> 11/09/2007)]
+* [wiki:week5 Week 5 (11/12/2007 -> 11/23/2007)]
+* [wiki:week6 Week 6 (11/26/2007 -> 11/30/2007)]
+* [wiki:week7 Week 7 (12/03/2007 -> 12/07/2007)]
+* [wiki:week8 Week 8 (12/10/2007 -> 12/14/2007)]
+* [wiki:week9 Week 9 (12/17/2007 -> 12/21/2007)]
+* [wiki:week10 Week 10 (01/07/2008 -> 01/11/2008)]
+* [wiki:week11 Week 11 (01/14/2008 -> 01/18/2008)]
+* '''Week 12 (01/21/2008 -> 01/25/2008)'''
+* [wiki:week13 Week 13 (02/11/2008 -> 02/15/2008)]
+* [wiki:week14 Week 14 (02/18/2008 -> 02/22/2008 )]

@@ -1,7 +1,7 @@
 Finish off the conditional checking and the rebuild of UnicornCall.[[BR]]
 There are still things that are not implemented : 
- * Outputseq and outputgroup in the tasklist : should be easy to add with a group number in the Response
- * The param tag inside the exec tag, much more trickier to implement
+* Outputseq and outputgroup in the tasklist : should be easy to add with a group number in the Response
+* The param tag inside the exec tag, much more trickier to implement
 ----
 The build of UnicornCall is finished, we just have to mix it with John's work to  deal with the conditional checking.
 ----
@@ -10,26 +10,26 @@ We're beginning the tests and debugging... that's gonna take ages in my guess
 We had some problem with the observationresponse.jar and the InitialiazerError[[BR]]
 We had problem with the Malformed /xxxx , it's due to the unicorn properties, under windows you got to add double / in the address
 ----
- * We got to mix up our solutions with John '''DONE'''
- * Re do the ant file to compile '''DONE (Florent)''' 
- * Clean the whole project including the .hiep and so on '''DONE (Florent)'''
- * Write a real tasklist xml with real observers for the tests '''DONE (Jonathan)'''
- * Run the standalone debugging '''ON ITS WAY (Both)'''
- * Deploy on flyingman server for the tests and debugging
+* We got to mix up our solutions with John '''DONE'''
+* Re do the ant file to compile '''DONE (Florent)''' 
+* Clean the whole project including the .hiep and so on '''DONE (Florent)'''
+* Write a real tasklist xml with real observers for the tests '''DONE (Jonathan)'''
+* Run the standalone debugging '''ON ITS WAY (Both)'''
+* Deploy on flyingman server for the tests and debugging
 ----
 First Problems and bugs : 
- *  Sax Loader to recognize the new actual tasklist we created '''Solved'''
- * Invalid byte 2 of 3 bytes UTF-8 sequence '''Solved'''
- * Guess who's back!! tasklist schema... sequence can only appear in the specified order... gotta to do the schema again '''Solved'''
- * Missused TasklistType instead of TasklistDocument '''Solved'''
- * Null Pointer in TLTExec '''Solved'''
- * Enhance expand algorithm '''Solved'''
- * Correct funtion parameters in tree and unmarshaller '''Solved'''
- * Add static initializer '''Solved'''
- * Problem between TInputMethodEnum and string casting in the mapping & unmarshaller '''Solved'''
- * aRequest is null in the generation of the RequestList '''Solved'''
- * InvocationTargetException... what the hell is that? qqf? '''Solved'''
+*  Sax Loader to recognize the new actual tasklist we created '''Solved'''
+* Invalid byte 2 of 3 bytes UTF-8 sequence '''Solved'''
+* Guess who's back!! tasklist schema... sequence can only appear in the specified order... gotta to do the schema again '''Solved'''
+* Missused TasklistType instead of TasklistDocument '''Solved'''
+* Null Pointer in TLTExec '''Solved'''
+* Enhance expand algorithm '''Solved'''
+* Correct funtion parameters in tree and unmarshaller '''Solved'''
+* Add static initializer '''Solved'''
+* Problem between TInputMethodEnum and string casting in the mapping & unmarshaller '''Solved'''
+* aRequest is null in the generation of the RequestList '''Solved'''
+* InvocationTargetException... what the hell is that? qqf? '''Solved'''
 = ''' ALLELUIA!!!! IT WORKS IN FIRST STANDALONE COMMAND LINE!!!''' =
- * We saved the tasklist that works just in case :D
+* We saved the tasklist that works just in case :D
 
- * We're launching higher tests on the tasklist ( multiple ifs and exec everywhere !) sounds fun i know
+* We're launching higher tests on the tasklist ( multiple ifs and exec everywhere !) sounds fun i know
