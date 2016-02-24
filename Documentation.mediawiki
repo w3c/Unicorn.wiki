@@ -7,9 +7,9 @@ The Unicorn interface gives you additional control over what you want to validat
 == What do you want to validate? ==
 You can tell Unicorn what to validate in any of the following ways:
 
- * By identifying a page on the Web with a URI.
- * By uploading a file (useful when your page isn't yet on the Web). Choose the "By File Upload" tab for this option.
- * By pasting markup directly into a form. Choose the "By Direct Input" tab for this option.
+* By identifying a page on the Web with a URI.
+* By uploading a file (useful when your page isn't yet on the Web). Choose the "By File Upload" tab for this option.
+* By pasting markup directly into a form. Choose the "By Direct Input" tab for this option.
 
 == What services do you want Unicorn to perform? ==
 By default, Unicorn performs all the [http://code.w3.org/unicorn/wiki/Documentation/FAQ#checks checks] it can for the type of document you tell it to validate. This is the "General Conformance Check" option under "Select a task"
