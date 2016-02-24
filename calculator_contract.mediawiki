@@ -1,8 +1,8 @@
 The contract between the framework Unicorn and an observer is composed of two files located on observer side :
-    * [wiki:calculator_contract#observer.wadl observer.wadl]
-    * [wiki:calculator_contract#observer.rdf observer.rdf]
+* [[calculator_contract#observer.wadl|observer.wadl]]
+* [[calculator_contract#observer.rdf|observer.rdf]]
 
-To learn more : [http://www.w3.org/QA/Tools/Unicorn/contract/]
+To learn more : [[http://www.w3.org/QA/Tools/Unicorn/contract/]]
 
 = observer.wadl =
 
@@ -12,13 +12,12 @@ An xml file which has to be validated by the schema [wiki:observer-response.xsd]
 * what is the type of the parameters
 
 Some examples:
-* [wiki:appc-checker.wadl]
-* [wiki:css-validator.wadl]
-* [wiki:markup-validator.wadl]
+* [[appc-checker.wadl]]
+* [[css-validator.wadl]]
+* [[markup-validator.wadl]]
 
 This contract usually has 2 main parts:
-{{{
-#!xml
+<pre>
 <application>
   <grammars>
     <xs:schema>   
@@ -34,11 +33,9 @@ This contract usually has 2 main parts:
     ...
   </resources>
 </application>
-}}}
-
+</pre>
 == full source of observer.wadl ==
-{{{
-#!xml
+<pre>
 <?xml version="1.0"  encoding="utf-8"?>
 
 <application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -70,8 +67,7 @@ This contract usually has 2 main parts:
       </resource>
     </resources>
 </application>
-}}}
-
+</pre>
 == Explanation ==
 
 * The first part defines a complex type tX2. A tX2 type can take only two values, 0 or 1.
@@ -98,8 +94,7 @@ This file contains all localized information, lists of mimetypes handled by each
     * One or more ucn:inputMethod containing the exactly one ucn:Parameter itself containing One or more ucn:mimetype elements to define each mimetype handled by the method.
 
 In our case we have just one method, ''CalculatorGET'', which takes an uri containing text. So the mimetype will be ''text/plain.'' 
-{{{
-#!xml
+<pre>
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <!DOCTYPE owl [
 	<!ENTITY ucn "http://www.w3.org/unicorn">
@@ -132,4 +127,4 @@ In our case we have just one method, ''CalculatorGET'', which takes an uri conta
 	</ucn:Observer>
 
 </rdf:RDF>
-}}}
+</pre>
