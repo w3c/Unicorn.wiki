@@ -18,5 +18,5 @@ What has been done :
 * '''IndexGenerator'''-->Changed the enum in the IndexGenerator
 * '''TasklistUnmarshallerJAXB''' -->We adapted almost everything to fit the new execution level -> new name = TasklistUnmarshallerBeans
 * Currently continuing all the big stuff :Observation, UnicornCall, Task.
-   * We 're doing the Task right now with recursion resolution and execution level in the tree.
+*** We 're doing the Task right now with recursion resolution and execution level in the tree.
 *  We had to change slightly the schema in order to solve some problems: you can find the new one here

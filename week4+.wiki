@@ -58,10 +58,10 @@ We'll also have to change all the references to priorities and find a new system
     * Adapt the Parameter and ParameterFactory with the new enumeration tUi
 [[BR]]
 * '''Second solution''' : do it sequentially. Once we replaced the subtasks we just parse the resulting tasklist and execute all the <exec> tag at the same level at the same time
-  * impossible to implement and poor in a term of performance 
+** impossible to implement and poor in a term of performance 
 
 * '''Third solution''' : Pre process the XML of the tasklist and create a fake-compiler to process this XML as it looks like a programming language.
-  * Might be sooo heavy to settle just to process some <Ifs>... then we gave up. Might be a good idea for more complex systems
+** Might be sooo heavy to settle just to process some <Ifs>... then we gave up. Might be a good idea for more complex systems
 
  = Features to commit on dev = 
 * Should we commit the observationresponse performed with XMLBeans and introduce therefore the new librairies ? yes

@@ -17,7 +17,7 @@ Unicorn is an open source software tool developed in  Java. If you want to play 
 * You can [wiki:Download Get the Code] from our public code repository. As of today, no packaged version has been produced.
 * Interested in how Unicorn works? The [http://www.w3.org/QA/Tools/Unicorn/arch/ Architecture overview] explains the basics of what makes the framework tick, and the latest [http://www.w3.org/2006/09/28-qa-minutes record of the latest code review] (2006-09-28) gives insight in how the source code is organized.
 * Unicorn uses a number of specific document formats. They are all  documented, with examples:
-   * [Observer/Contract Contract Spec]
-   * [http://www.w3.org/QA/Tools/Unicorn/tasks/ Tasks Spec]
-   * [Observer/Response Observers output Spec]
-   * [http://www.w3.org/QA/Tools/Unicorn/templates/ Templates Spec]
+*** [Observer/Contract Contract Spec]
+*** [http://www.w3.org/QA/Tools/Unicorn/tasks/ Tasks Spec]
+*** [Observer/Response Observers output Spec]
+*** [http://www.w3.org/QA/Tools/Unicorn/templates/ Templates Spec]

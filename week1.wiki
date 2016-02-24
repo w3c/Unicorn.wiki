@@ -5,8 +5,8 @@
 
 * Configuration of the environment.
 * Installation of Unicorn on Tomcat server.
-   * UNICORN_URL = http://flyingman.sophia.w3.org:8180/unicorn
-   * UNICORN_HOME = /usr/share/tomcat5.5-webapps/unicorn/ 
+*** UNICORN_URL = http://flyingman.sophia.w3.org:8180/unicorn
+*** UNICORN_HOME = /usr/share/tomcat5.5-webapps/unicorn/ 
 * Modification of build.xml to deploy or undeploy WAR file with Ant.
 
 ----

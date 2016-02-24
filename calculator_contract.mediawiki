@@ -74,8 +74,8 @@ This contract usually has 2 main parts:
 * Inside <resources>..</ressources> tags, we define several ressources of our observer. In our case, we have just one resource, calculator.php, based on ''!http://localhost/'' (Full path of our observer will be ''!http://localhost/calculator.php'').
 * Our observer have only one input method (read from an URI), so we have to define the only one entry <method>..</method>
  There are two attributes for the tag <method> : 
-   * name : GET or POST.
-   * id : method's key name. We'll use this id in observer.rdf.
+*** name : GET or POST.
+*** id : method's key name. We'll use this id in observer.rdf.
  This input method takes 3 parameters (of which two are optional).
      * uri : path of a file which contains some simple arithmetic operations (notype define).
      * x2 : (optional) it's a complex type to multiply results by 2 (which is declared in the first part). 
