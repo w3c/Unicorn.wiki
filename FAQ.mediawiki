@@ -14,7 +14,7 @@ Learn more [http://validator.w3.org/docs/help.html#validation_basics about marku
 == How do I get started making my pages valid? ==
 See [http://www.w3.org/QA/2002/09/Step-by-step Making your website valid: a step by step guide] and see other [http://www.w3.org/QA/Library/#websitequality resources on Web quality].
 
-== What validation services does Unicorn perform? == #checks
+== What validation services does Unicorn perform? ==
 Today Unicorn aggregates results from the following tools:
 
  * [http://validator.w3.org/ Markup validator (HTML, XHTML, ...)]. See also the [http://validator.w3.org/docs/help.html Markup validator FAQ].
