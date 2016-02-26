@@ -1,4 +1,4 @@
-[http://validator.w3.org/unicorn/ Unicorn] is W3C's unified validator, which helps people improve the quality of their Web pages by performing a variety of [wiki:Documentation/FAQ#checks checks]. Unicorn gathers the results of the popular HTML and CSS validators, as well as other useful services.
+[https://validator.w3.org/unicorn/ Unicorn] is W3C's unified validator, which helps people improve the quality of their Web pages by performing a variety of [[FAQ#What_validation_services_does_Unicorn_perform|checks]]. Unicorn gathers the results of the popular HTML and CSS validators, as well as other useful services.
 
 This site addresses these audiences:
 
@@ -6,22 +6,22 @@ This site addresses these audiences:
 * '''Developers''', those who wish to add new services, work on existing services, or help develop the underlying Unicorn framework.
 * '''Server Managers,''' those who wish to run their own Unicorn service locally.
 
-'''[http://www.w3.org/QA/Tools/Donate Make a donation]''' to support the free Unicorn service and see below for providing feedback or reporting a bug.
+'''[https://www.w3.org/support/ Make a donation]''' to support W3C Developer Tools and the free Unicorn service and see below for providing feedback or reporting a bug.
 
 == Use Unicorn - Make the Web Better! ==
 Learn more about how to use Unicorn to improve the quality of your Web pages.
 
-* [wiki:Documentation/FAQ#checks Validation services aggregated by Unicorn]
-* [wiki:Documentation/Howto How to use Unicorn]
-* [wiki:Documentation/FAQ Frequently Asked Question (FAQ)] including [wiki:Documentation/FAQ#HowdoIgetstartedmakingmypagesvalid how to get started making your pages valid?].
-* The Unicorn interface is available in more than 20 languages. [http://validator.w3.org/unicorn/translations Help make Unicorn available in your language] by adding a translation or improving an existing one.
+* [[FAQ#What_validation_services_does_Unicorn_perform|Validation services aggregated by Unicorn]]
+* [[Howto|How to use Unicorn]]
+* [[FAQ|Frequently Asked Question (FAQ)]] including [[FAQ#How_do_I_get_started_making_my_pages_valid|How to get started making your pages valid?]].
+* The Unicorn interface is available in more than 20 languages. [https://validator.w3.org/unicorn/translations Help make Unicorn available in your language] by adding a translation or improving an existing one.
 
-== Suggestions and Bug Reports == #Feedback
+== Suggestions and Bug Reports ==
 We welcome your comments, suggestions, and bug reports.
 
-* For general discussion and feedback, use the [http://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list !public-unicorn@w3.org
-* For bug reports, open a [/newticket?type=defect new ticket] in the [/report issue database].
-* For new feature ideas, send us an [/newticket?type=enhancement enhancement request].
+* For general discussion and feedback, use the [https://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list public-unicorn@w3.org
+* For bug reports, open a [/w3c/Unicorn/issues/new?labels=bug new "bug" issue] in the [/w3c/Unicorn/issues issues database].
+* For new feature ideas, send us an [/w3c/Unicorn/issues/new?labels=enhancement enhancement request].
 
 Thanks for supporting Unicorn!
 
@@ -31,17 +31,17 @@ W3C welcomes community participation to improve the open source Unicorn project.
 === Add a new service to Unicorn ===
 Unicorn is designed so that people may easily create and integrate new validation services.
 
-* [wiki:Documentation/Observer develop and test a new service]
-* [wiki:Documentation/Observer/Tutorial tutorial on creating a new service]
+* [[Observer|develop and test a new service]]
+* [[Observertutorial|tutorial on creating a new service]]
 
 === Contribute code to Unicorn ===
-* [wiki:Documentation/Install download and install Unicorn]
-* [wiki:Documentation/Architecture overview of Unicorn architecture]
+* [[Install|download and install Unicorn]]
+* [[Architecture|overview of Unicorn architecture]]
 
-If you are interested in contributing to the Unicorn code base, please write to !public-qa-dev@w3.org.
+If you are interested in contributing to the Unicorn code base, please write to public-qa-dev@w3.org.
 
 == Run a Unicorn Server ==
 You may also wish to download and install your own Unicorn server (e.g., behind a company firewall).
 
-* [wiki:Documentation/Install download and install Unicorn]
-* [wiki:Documentation/Tasklist create a custom set of services for your audience (a "tasklist")]
+* [[Install|download and install Unicorn]]
+* [[Tasklist|create a custom set of services for your audience (a "tasklist")]]
