@@ -35,7 +35,7 @@ Unicorn is designed so that people may easily create and integrate new validatio
 * [[Observertutorial|tutorial on creating a new service]]
 
 === Contribute code to Unicorn ===
-* [[Install|download and install Unicorn]]
+* [https://github.com/w3c/Unicorn/blob/master/README.md download and install Unicorn]
 * [[Architecture|overview of Unicorn architecture]]
 
 If you are interested in contributing to the Unicorn code base, please write to public-qa-dev@w3.org.
@@ -43,5 +43,5 @@ If you are interested in contributing to the Unicorn code base, please write to 
 == Run a Unicorn Server ==
 You may also wish to download and install your own Unicorn server (e.g., behind a company firewall).
 
-* [[Install|download and install Unicorn]]
+* [https://github.com/w3c/Unicorn/blob/master/README.md download and install Unicorn]
 * [[Tasklist|create a custom set of services for your audience (a "tasklist")]]
