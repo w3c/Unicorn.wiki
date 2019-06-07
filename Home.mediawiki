@@ -19,7 +19,7 @@ Learn more about how to use Unicorn to improve the quality of your Web pages.
 == Suggestions and Bug Reports ==
 We welcome your comments, suggestions, and bug reports.
 
-* For general discussion and feedback, use the [https://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list public-unicorn@w3.org
+* For general discussion and feedback, use the [https://lists.w3.org/Archives/Public/public-qa-dev/ publicly archived] mailing-list public-qa-dev@w3.org
 * For bug reports, open a [/w3c/Unicorn/issues/new?labels=bug new "bug" issue] in the [/w3c/Unicorn/issues issues database].
 * For new feature ideas, send us an [/w3c/Unicorn/issues/new?labels=enhancement enhancement request].
 
