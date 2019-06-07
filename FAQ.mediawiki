@@ -1,7 +1,7 @@
 [[PageOutline]]
 
 = Frequently Asked Questions =
-Please send additional questions or suggestions to the [http://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list !public-unicorn@w3.org
+Please send additional questions or suggestions to the [http://lists.w3.org/Archives/Public/public-qa-dev/ publicly archived] mailing-list !public-qa-dev@w3.org
 
 == What is Unicorn? ==
 Unicorn is W3C's unified validator, which helps people improve the quality of their Web pages by performing a variety of checks. Unicorn gathers the results of the popular HTML and CSS validators, as well as other useful services.
