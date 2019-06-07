@@ -5,4 +5,4 @@ To make Unicorn better, we need user and developer feedback. Even if you're not 
 For bug reports please feel free to open a [/newticket?type=defect new ticket] in the [/report issue database].[[BR]]
 If you have an idea for a new feature, you can create an [/newticket?type=enhancement enhancement request].
 
-The [http://lists.w3.org/Archives/Public/public-unicorn/ publicly archived] mailing-list public-unicorn@w3.org is a better place for general feedback on Unicorn.
+The [http://lists.w3.org/Archives/Public/public-qa-dev/ publicly archived] mailing-list public-qa-dev@w3.org is a better place for general feedback on Unicorn.
