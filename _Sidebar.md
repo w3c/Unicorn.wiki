@@ -1,0 +1,1 @@
+Use an extra layer of security with two factor authentication (2FA) when logging into google
